@@ -1,0 +1,5 @@
+project_id = "codementor"
+
+[functions.codementor-ai]
+# This function verifies each user token with Supabase Auth before reading or reserving quota.
+verify_jwt = false

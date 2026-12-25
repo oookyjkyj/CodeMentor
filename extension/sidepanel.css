@@ -1,0 +1,308 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #f7f7f8;
+  color: #202124;
+}
+
+.header {
+  padding: 18px 16px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e5e5;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.brand { font-size: 20px; font-weight: 750; }
+.subtitle { margin-top: 3px; font-size: 12px; color: #777; }
+.main { padding: 14px; }
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e7e7e7;
+  border-radius: 14px;
+  padding: 15px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.04);
+}
+
+.card h2 { font-size: 15px; margin: 0 0 9px; }
+.card p { font-size: 13px; line-height: 1.55; color: #555; }
+
+button {
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px;
+  background: #222;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button:hover { opacity: .9; }
+
+.secondary {
+  background: #ececef;
+  color: #333;
+}
+
+.secondary:disabled { opacity: .55; cursor: not-allowed; }
+
+.status, .notice {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #777;
+}
+
+.tutor-message {
+  background: #f4f4f5;
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.hidden { display: none; }
+
+.preview-wrap {
+  background: #151515;
+  border-radius: 10px;
+  overflow: hidden;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#previewImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+.card-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card-title-row h2 { margin: 0; }
+
+.text-button {
+  width: auto;
+  background: transparent;
+  color: #777;
+  padding: 4px 6px;
+  font-size: 12px;
+}
+.field-label{display:block;font-size:12px;font-weight:650;margin:12px 0 6px}
+input,textarea{width:100%;border:1px solid #d8d8dc;border-radius:9px;padding:10px;font:13px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;outline:none}
+input:focus,textarea:focus{border-color:#777}
+#recognizedCode{min-height:230px;resize:vertical;margin:9px 0;background:#111315;color:#f4f4f4;font:12px/1.55 Consolas,"Liberation Mono",monospace;tab-size:4}
+.language-badge{display:inline-block;margin:3px 0 4px;padding:5px 8px;border-radius:999px;background:#f0f0f2;font-size:11px;color:#555}
+.busy{opacity:.65;cursor:wait}
+
+.mode-box{margin-top:10px;padding:10px;border:1px solid #e2e2e5;border-radius:10px;background:#fafafa}
+.mode-badge{display:inline-block;padding:5px 8px;border-radius:999px;background:#111;color:#fff;font-size:11px;font-weight:700}
+.mode-reason{margin-top:8px;font-size:12px;line-height:1.5;color:#555}
+.mode-actions{display:flex;gap:7px;margin-top:9px}
+.mini-button{flex:1;padding:8px 7px;font-size:11px;background:#eee;color:#222}
+ .chat-area{
+  margin-top:12px;
+  height:min(58vh,680px);
+  min-height:430px;
+  max-height:680px;
+  overflow-y:auto;
+  padding:4px 6px 10px 2px;
+  scroll-behavior:smooth
+}
+.chat-bubble{
+  margin:10px 0;
+  padding:12px 13px;
+  border-radius:11px;
+  font-size:13px;
+  line-height:1.68;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere
+}
+.chat-bubble.tutor{background:#f0f0f2;color:#222;margin-right:14px}
+.chat-bubble.student{background:#111;color:#fff;margin-left:26px}
+.chat-label{display:block;font-size:10px;font-weight:700;opacity:.65;margin-bottom:4px}
+.student-answer{min-height:78px;resize:vertical;margin-top:10px}
+.answer-actions{display:flex;gap:8px;margin-top:8px}
+.answer-actions button{
+  flex:1 1 0;
+  width:0;
+  min-height:46px;
+  margin:0;
+  padding:12px 8px;
+}
+
+.app-title-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.completion-head{font-weight:800;font-size:14px;margin-bottom:10px}
+.note-title-input{width:100%;font-weight:700;margin-bottom:9px}
+.learning-note{padding:11px;border-radius:10px;background:#f6f6f7;font-size:12px;line-height:1.6;white-space:pre-wrap}
+.note-actions{display:flex;gap:8px;margin-top:10px}
+.note-actions button{flex:1 1 0;width:0;min-height:46px;margin:0;padding:12px 8px}
+.history-overlay{position:fixed;inset:0;background:#fff;z-index:9999;overflow:auto}
+.history-panel{padding:14px}
+.history-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.history-header h2{margin:0;font-size:17px}
+.history-item{
+  display:block;width:100%;text-align:left;
+  border:1px solid #e2e2e5;border-radius:11px;padding:12px;
+  margin:0 0 9px;background:#fff;color:#222;cursor:pointer
+}
+.history-item:hover{background:#fafafa}
+.history-item-title{font-weight:750;font-size:13px;margin-bottom:5px}
+.history-item-meta{font-size:11px;color:#777}
+.history-empty{padding:24px 8px;text-align:center;color:#777;font-size:12px;line-height:1.6}
+.history-subtitle{font-size:13px;margin:16px 0 8px}
+.history-conversation{border:1px solid #e4e4e6;border-radius:10px;padding:8px;max-height:380px;overflow:auto;margin-bottom:12px}
+.history-msg{padding:8px 9px;border-radius:9px;margin:6px 0;font-size:11px;line-height:1.5;white-space:pre-wrap}
+.history-msg.tutor{background:#f0f0f2;margin-right:12px}
+.history-msg.student{background:#111;color:#fff;margin-left:18px}
+.danger-button{width:100%;background:#fff;color:#a00;border:1px solid #d9bcbc}
+
+.ready-finish-box{margin-top:11px;padding:11px;border:1px solid #dedee2;border-radius:11px;background:#fafafa}
+.ready-finish-title{font-size:13px;font-weight:800;margin-bottom:5px}
+.ready-finish-text{font-size:12px;line-height:1.5;color:#555}
+.ready-finish-actions{display:flex;gap:8px;margin-top:10px}
+.ready-finish-actions button{flex:1 1 0;width:0;min-height:46px;margin:0;padding:12px 8px}
+.manual-finish-button{width:100%;margin-top:9px}
+
+.new-session-button{width:100%;margin-top:8px}
+
+#inlineHistoryButton{margin-right:4px}
+
+#tutorCard{min-height:72vh}
+@media (max-height:760px){.chat-area{height:52vh;min-height:330px}}
+
+.history-help{font-size:12px;color:#666;line-height:1.5;margin:0 0 10px}
+.history-open{font-size:11px;font-weight:700;margin-top:7px;color:#333}
+.learning-note strong,.chat-bubble strong,.history-msg strong{font-weight:800}
+
+/* v0.7.0 educational execution-state visualizer */
+.viz-help{font-size:12px;line-height:1.6;color:#64748b;margin:8px 0}
+.viz-counter{margin:12px 0 6px;font-weight:700;font-size:12px}
+.viz-source,.viz-output{padding:10px;background:#f1f5f9;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.7;min-height:24px}
+.viz-active{background:#dbeafe;border-left:3px solid #2563eb;padding-left:5px;font-weight:700}
+.viz-heading{font-size:12px;font-weight:700;margin:12px 0 6px}
+.viz-vars{display:flex;flex-wrap:wrap;gap:8px;min-height:40px;align-items:center;font-size:12px}
+.viz-variable{display:flex;flex-direction:column;min-width:66px;text-align:center;border:1px solid #93c5fd;border-radius:9px;overflow:hidden;background:#eff6ff}
+.viz-variable small{padding:3px;background:#dbeafe}.viz-variable strong{font-size:19px;padding:9px}
+.viz-question{font-size:12px;margin:8px 0;color:#1d4ed8}.viz-controls{display:flex;gap:8px;justify-content:space-between;margin-top:8px}
+/* v0.8: embedded conversational visual metaphors */
+.inline-metaphor{margin:12px 0 2px;padding:12px;border:1px solid #c7d2fe;border-radius:12px;background:#f8faff;color:#1e293b;white-space:normal}
+.metaphor-view{margin-top:10px}.metaphor-count{font-size:11px;color:#64748b;margin-bottom:8px}
+.metaphor-matrix{display:flex;flex-direction:column;gap:6px}.metaphor-row{display:flex;align-items:center;gap:5px;flex-wrap:wrap}.metaphor-row small{min-width:35px;color:#475569}
+.metaphor-cell{border:1px solid #cbd5e1;border-radius:6px;padding:7px;background:white;font-weight:700;min-width:24px;text-align:center}.metaphor-cell.selected{background:#dbeafe}.metaphor-cell.active{background:#bfdbfe;border-color:#2563eb;outline:2px solid #60a5fa}
+.metaphor-variable{border:1px solid #93c5fd;border-radius:8px;background:#eff6ff;display:flex;flex-direction:column;min-width:64px;align-items:center;padding:6px}.metaphor-variable strong{font-size:18px}
+.metaphor-detail,.metaphor-output,.metaphor-question{font-size:12px;line-height:1.6;margin-top:9px}.metaphor-output{background:#e2e8f0;border-radius:6px;padding:7px}.metaphor-question{color:#1d4ed8}.metaphor-controls{display:flex;gap:8px;margin-top:9px}.metaphor-controls button{flex:1;min-width:0;padding:8px}
+
+/* v0.9 AI-selected inline concept metaphors */
+.metaphor-general{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:10px 0}
+.metaphor-cell{min-width:78px;max-width:100%;flex:1 1 90px;border:1px solid #b9c9dd;border-radius:10px;background:#f2f6fc;padding:9px;overflow-wrap:anywhere;color:#202b39}
+.metaphor-cell small{display:block;color:#596b80;margin-bottom:4px}
+.metaphor-cell b{display:block;font-size:13px}
+.metaphor-arrow{font-size:18px;color:#45698b}
+.metaphor-note{font-size:11px;color:#6a7585;margin:7px 0}
+
+/* v0.9.1: unified chat presentation */
+.chat-bubble.tutor { background:#f5f6f8; border:1px solid #e3e6eb; margin-right:0; }
+.chat-bubble.student { background:#20242c; margin-left:22px; }
+.inline-metaphor { border:1px solid #d9e0ec; background:#fff; border-radius:10px; margin-top:12px; padding:12px; }
+.metaphor-general { display:grid; grid-template-columns:repeat(auto-fit,minmax(95px,1fr)); gap:7px; align-items:stretch; }
+.metaphor-cell { min-width:0; overflow-wrap:anywhere; }
+.ready-finish-box { margin:12px 0; border:1px solid #d9e0ec; border-radius:11px; background:#f5f6f8; padding:12px; }
+.ready-finish-actions { display:flex; gap:8px; }
+.ready-finish-actions button { flex:1; min-width:0; }
+
+/* v1.0 consistent inline teaching cards */
+.inline-metaphor{background:#fff;border:1px solid #dfe3e9;box-shadow:none;color:#252a33;max-width:100%;box-sizing:border-box}
+.metaphor-title{font-size:13px;font-weight:750;line-height:1.45}
+.metaphor-note{font-size:10px;color:#737b86;line-height:1.5}
+.metaphor-general{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;align-items:stretch}
+.metaphor-cell{box-sizing:border-box;min-width:0;max-width:none;flex:none;padding:10px 8px;border:1px solid #e1e5eb;background:#f7f8fa;border-radius:9px}
+.metaphor-cell small{font-size:10px;line-height:1.4}.metaphor-cell b{font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.metaphor-sequence{grid-template-columns:repeat(2,minmax(0,1fr))}.metaphor-arrow{display:none}
+.metaphor-description{font-size:11px;line-height:1.55;color:#49515e;margin:8px 0}
+.metaphor-reveal{font-size:11px;line-height:1.6;padding:9px;border-radius:8px;background:#eef4ff;margin-top:8px}
+.metaphor-reveal[hidden]{display:none}.metaphor-reveal-button{font-size:11px;background:#f4f6f9;color:#2e405b;border:1px solid #dfe4eb;border-radius:8px;padding:8px 10px;margin-top:8px;width:100%}
+.metaphor-loading{font-size:11px;color:#737b86;padding:10px 0}
+
+.trace-card {
+  margin-top: 9px;
+  padding: 10px;
+  overflow-wrap: anywhere;
+  border: 1px solid #c8dbd3;
+  border-radius: 10px;
+  background: #f5faf8;
+  color: #243c31;
+  font-size: 12px;
+}
+
+.trace-details {
+  display: grid;
+  grid-template-columns: minmax(56px, 0.65fr) minmax(0, 1.35fr);
+  gap: 5px 9px;
+  margin: 7px 0 0;
+  line-height: 1.45;
+}
+
+.trace-details dt { font-weight: 650; }
+.trace-details dd { margin: 0; white-space: pre-wrap; }
+.trace-variation-caption { margin-bottom: 6px; font-size: 12px; }
+.trace-variation-button { padding: 8px; font-size: 12px; }
+
+.what-if-box {
+  margin-top: 13px;
+  padding: 11px;
+  border: 1px solid #dfe8e3;
+  border-radius: 10px;
+}
+
+.what-if-box summary { cursor: pointer; font-size: 13px; font-weight: 650; }
+#whatIfCode {
+  min-height: 120px;
+  resize: vertical;
+  margin-bottom: 8px;
+  font: 12px/1.55 Consolas, "Liberation Mono", monospace;
+  tab-size: 4;
+}
+
+.what-if-controls { display: flex; align-items: center; gap: 6px; margin-top: 7px; }
+.what-if-controls button { flex: 1; padding: 8px 4px; font-size: 12px; }
+.what-if-controls strong { flex: 0 0 auto; white-space: nowrap; font-size: 11px; }
+#manualCodeButton { margin-top: 6px; }
+
+.entry-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 9px;
+  margin-top: 4px;
+}
+.entry-actions .text-button { margin-top: 0; }
+.ai-account summary { font-weight: 700; cursor: pointer; }
+.ai-account p { margin: 8px 0; }
+.ai-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 9px 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.ai-consent.hidden { display: none; }
+.ai-consent input { width: auto; margin: 3px 0 0; flex: 0 0 auto; }
+.ai-account button:not(.hidden) { margin-top: 4px; }
+#traceExplanationButton { margin: 4px 0 0; }

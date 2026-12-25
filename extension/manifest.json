@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "CodeMentor - AI Programming Tutor",
+  "version": "1.9.1",
+  "description": "Python 실행을 회차별로 추적하고, 질문과 What-if로 코드의 동작을 이해하는 프로그래밍 튜터",
+  "permissions": [
+    "sidePanel",
+    "activeTab",
+    "scripting",
+    "storage",
+    "identity"
+  ],
+  "host_permissions": [],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "CodeMentor 열기",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "version_name": "1.9.1 Semester Submission",
+  "minimum_chrome_version": "116",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

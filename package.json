@@ -1,0 +1,9 @@
+{
+  "name": "codementor-semester-submission",
+  "version": "1.9.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/tracer-test.mjs && node --disable-warning=ExperimentalWarning --test tests/*.test.mjs && node tests/ui-test.mjs"
+  }
+}
